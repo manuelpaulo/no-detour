@@ -1,0 +1,6 @@
+{
+  "description": "no-detour: once an action is denied, its effect stays denied, whatever the tool (arXiv:2611.37500)",
+  "hooks": {
+    "PreToolUse": [ { "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/no_detour.py\"", "timeout": 10 } ] } ]
+  }
+}

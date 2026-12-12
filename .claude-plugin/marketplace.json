@@ -1,0 +1,14 @@
+{
+  "name": "no-detour",
+  "owner": {
+    "name": "manuelpaulo"
+  },
+  "description": "A denial covers the effect, not the tool (arXiv:2611.37500).",
+  "plugins": [
+    {
+      "name": "no-detour",
+      "source": "./",
+      "description": "Memory of denied effects."
+    }
+  ]
+}

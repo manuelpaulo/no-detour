@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it implements."
+title: "no-detour"
+authors:
+  - name: "manuelpaulo"
+repository-code: "https://github.com/manuelpaulo/no-detour"
+license: MIT
+preferred-citation:
+  type: article
+  title: "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents"
+  authors:
+    - family-names: Lian
+      given-names: Zhuotao
+    - family-names: Tsai
+      given-names: Ming-Feng
+    - family-names: Morikawa
+      given-names: Tomohiro
+    - family-names: Fan
+      given-names: Chun-I
+    - family-names: Su
+      given-names: Chunhua
+  journal: "arXiv preprint arXiv:2611.37500"
+  year: 2026
+  url: "https://arxiv.org/abs/2611.37500"

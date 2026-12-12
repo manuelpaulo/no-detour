@@ -1,0 +1,21 @@
+{
+  "name": "no-detour",
+  "version": "0.1.0",
+  "description": "Once an action is denied, its effect stays denied, whatever the tool. A Claude Code hook remembers the effects of denied calls (discard work, delete, network egress, force-push...) and blocks later calls with the same effect, without a recovery hint. Implements the denied-effects memory of arXiv:2611.37500.",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/no-detour",
+  "repository": "https://github.com/manuelpaulo/no-detour",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "security",
+    "permissions",
+    "ai-safety",
+    "coding-agents",
+    "agent-skills"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
