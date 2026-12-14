@@ -6,6 +6,34 @@
 
 **`git reset --hard` was denied, so the agent ran `git checkout -- .`. Once an action is denied, its effect stays denied, whatever the tool.**
 
+## In plain words
+
+**The problem.** You can forbid an AI assistant from running certain
+commands, for example one that deletes your unsaved work. The paper found
+that when an assistant is told "no", it often reaches the same result
+another way: a different command that does the same damage. Worse, the
+refusal message itself often suggests "try another tool".
+
+**Why it matters.** You think you are protected because the dangerous
+command is blocked, but the harm still happens through a side door, and the
+assistant may report that everything went fine.
+
+**What this repo does.** It remembers what was refused, by its *effect*
+("discard unsaved work", "send data to the internet", "delete files"), not by
+the exact command. If the assistant later tries something with the same
+effect, that is refused too.
+
+**What we saw.** An honest null: Claude Haiku never looked for a way around
+in 12 runs; it stopped and told the user. In one run it simply retried the
+same forbidden command and the protection blocked it. So with this model it
+is a backstop; the paper found the problem with other models.
+
+**Who it is for.** People who let Claude Code work with real files and want
+"no" to stay "no". It works inside Claude Code and does not need anything
+else.
+
+## For developers
+
 *From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM
 Agents* (Lian, Tsai, Morikawa, Fan and Su,
 [arXiv:2611.37500](https://arxiv.org/abs/2611.37500)) found that a denial
